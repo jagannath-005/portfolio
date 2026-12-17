@@ -410,8 +410,8 @@ export default function App() {
                           Details &amp; Contributions
                         </button>
 
-                        <div className="flex items-center gap-2">
-                          {project.demoUrl && (
+                        {project.demoUrl && (
+                          <div className="flex items-center gap-2">
                             <a
                               href={project.demoUrl}
                               target="_blank"
@@ -421,18 +421,8 @@ export default function App() {
                               <ExternalLink className="h-3.5 w-3.5" />
                               Demo
                             </a>
-                          )}
-                          <a
-                            href={project.githubUrl}
-                            target="_blank"
-                            rel="noreferrer"
-                            className="inline-flex items-center gap-1.5 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-chip)] px-3.5 py-2 text-xs font-semibold transition hover:border-[#F43F65]/40 sm:text-sm"
-                          >
-                            <Github className="h-4 w-4" />
-                            Code
-                            <ArrowUpRight className="h-3.5 w-3.5" />
-                          </a>
-                        </div>
+                          </div>
+                        )}
                       </div>
                     </article>
                   </TiltCard3D>

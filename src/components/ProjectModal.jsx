@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'framer-motion';
-import { ArrowUpRight, CheckCircle2, Github, Layers, Users, X } from 'lucide-react';
+import { ArrowUpRight, CheckCircle2, Layers, Users, X } from 'lucide-react';
 import { useEffect } from 'react';
 
 export default function ProjectModal({ project, onClose }) {
@@ -112,13 +112,6 @@ export default function ProjectModal({ project, onClose }) {
             )}
 
             <div className="mt-7 flex flex-wrap items-center justify-end gap-3 border-t border-[var(--border-subtle)] pt-5">
-              <button
-                type="button"
-                onClick={onClose}
-                className="rounded-xl border border-[var(--border-subtle)] px-4 py-2 text-sm font-medium text-[var(--text-secondary)] transition hover:bg-[var(--bg-chip)] hover:text-[var(--text-main)]"
-              >
-                Close
-              </button>
               {project.demoUrl && (
                 <a
                   href={project.demoUrl}
@@ -130,16 +123,13 @@ export default function ProjectModal({ project, onClose }) {
                   <ArrowUpRight className="h-4 w-4" />
                 </a>
               )}
-              <a
-                href={project.githubUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#F43F65] to-[#FF8290] px-4 py-2 text-sm font-semibold text-white transition hover:brightness-110"
+              <button
+                type="button"
+                onClick={onClose}
+                className="rounded-xl bg-gradient-to-r from-[#F43F65] to-[#FF8290] px-4 py-2 text-sm font-semibold text-white transition hover:brightness-110"
               >
-                <Github className="h-4 w-4" />
-                View Repository
-                <ArrowUpRight className="h-4 w-4" />
-              </a>
+                Close
+              </button>
             </div>
           </motion.div>
         </motion.div>
